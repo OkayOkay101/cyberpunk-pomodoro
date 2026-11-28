@@ -1,12 +1,12 @@
 # ⚡ Cyberpunk Focus: Pomodoro Station
 
+[English](README.md) | [ภาษาไทย](README_TH.md)
+
 ตัวจับเวลา Pomodoro ธีม Cyberpunk พร้อมเครื่องสังเคราะห์เสียงบรรยากาศในตัว ทำงานในเบราว์เซอร์ ไม่ต้อง build และไม่มี dependency ภายนอก
 
 [เดโมออนไลน์](https://okayokay101.github.io/cyberpunk-pomodoro/) · [หน้าทดสอบ](https://okayokay101.github.io/cyberpunk-pomodoro/test.html)
 
 ![ภาพหน้าจอ Cyberpunk Focus](docs/screenshot.png)
-
-[English](README.md) · **ภาษาไทย**
 
 ## ฟีเจอร์
 
@@ -24,6 +24,13 @@
 
 ### ลุค
 - **ธีมนีออน 4 แบบ:** Cyan Matrix, Neon Pink, Night City Yellow, Emerald Hacker
+
+## เทคโนโลยีที่ใช้ (Tech Stack)
+
+- **ส่วนหน้า (Frontend):** HTML5, CSS3, Vanilla JavaScript (ES6+), Canvas 2D
+- **ระบบเสียง:** Web Audio API (เครื่องสังเคราะห์เสียงและ `AnalyserNode`)
+- **ที่เก็บข้อมูลและออฟไลน์:** `localStorage`, Service Worker (`service-worker.js`), Web App Manifest (`manifest.webmanifest`)
+- **การทดสอบ:** Node.js 20 (`test-runner.js`), Python 3.12 (`unittest`, Playwright)
 
 ## ความต้องการของระบบ
 - เบราว์เซอร์รุ่นใหม่ที่รองรับ Web Audio และ `localStorage`
@@ -68,3 +75,7 @@ python scripts/check_python_syntax.py
 - `test-runner.js`, `test.html`: เทสต์ยูนิตของ Node และในเบราว์เซอร์
 - `tests/`: เทสต์ Python (unittest และ Playwright)
 - `scripts/`: สคริปต์ตรวจสอบของรีโป
+
+## สัญญาอนุญาต (License)
+
+ยังไม่มีไฟล์สัญญาอนุญาต (License) ในรีโพซิทอรีนี้
