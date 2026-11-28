@@ -1,12 +1,12 @@
 # ⚡ Cyberpunk Focus: Pomodoro Station
 
+[English](README.md) | [ภาษาไทย](README_TH.md)
+
 A neon sci-fi Pomodoro timer with a built-in ambient sound synthesizer. It runs in the browser with no build step and no external dependencies.
 
 [Live demo](https://okayokay101.github.io/cyberpunk-pomodoro/) · [Test dashboard](https://okayokay101.github.io/cyberpunk-pomodoro/test.html)
 
 ![Cyberpunk Focus app screenshot](docs/screenshot.png)
-
-[ภาษาไทย](README_TH.md) · **English**
 
 ## Features
 
@@ -24,6 +24,13 @@ A neon sci-fi Pomodoro timer with a built-in ambient sound synthesizer. It runs 
 
 ### Look
 - **Four neon themes:** Cyan Matrix, Neon Pink, Night City Yellow, Emerald Hacker.
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript (ES6+), Canvas 2D
+- **Audio:** Web Audio API (generative synthesizers and `AnalyserNode`)
+- **Storage & Offline:** `localStorage`, Service Worker (`service-worker.js`), Web App Manifest (`manifest.webmanifest`)
+- **Testing:** Node.js 20 (`test-runner.js`), Python 3.12 (`unittest`, Playwright)
 
 ## Requirements
 - A current desktop or mobile browser with Web Audio and `localStorage` support.
@@ -68,3 +75,7 @@ The browser test dashboard is [`test.html`](test.html).
 - `test-runner.js`, `test.html`: Node and browser unit tests
 - `tests/`: Python tests (unittest and Playwright)
 - `scripts/`: repository check scripts
+
+## License
+
+No license file is included in this repository.
